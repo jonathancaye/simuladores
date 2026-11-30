@@ -1539,7 +1539,8 @@ function simRender(){
   const row=(l,v,cls="")=>`<tr class="${cls}"><td>${l}</td><td class="num">${v}</td></tr>`;
   let h = row("Valor aplicado",brl(V))
     + row("Rentabilidade contratada", T.idx==="pre"? nf(R.r*100)+"% a.a." : `${fmtRate(T.idx,T.rate[T.idx]/100)} (${nf(R.r*100)}% a.a. proj.)`)
-    + row("Rendimento bruto",brl(R.bruto));
+    + row("Rendimento bruto",brl(R.bruto))
+    + row("Valor de resgate bruto",brl(V+R.bruto));
   if(R.iof>0) h += row(`IOF (${nf(iofRate(R.dc)*100,0)}% do rendimento)`,"− "+brl(R.iof));
   h += row(T.tipo==="trib"?`Imposto de renda (${irLbl(R.ir)})`:"Imposto de renda", T.tipo==="trib"?"− "+brl(R.irv):"Isento")
     + row("Rendimento líquido",brl(R.liq))
