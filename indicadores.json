@@ -9,7 +9,7 @@
     "data": "01/10/2026",
     "fonte": "BCB/SGS 13522"
   },
-  "atualizado_em": "2026-12-10T00:21-03:00",
+  "atualizado_em": "2026-12-10T02:48-03:00",
   "ipca_focus_12m": {
     "valor": 5.5246,
     "data": "2026-12-04",
@@ -37,5 +37,8 @@
       "2029": 4.0,
       "2030": 4.0
     }
-  }
+  },
+  "erros": [
+    "cdi: HTTP 304 Not Modified"
+  ]
 }
