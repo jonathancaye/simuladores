@@ -1,7 +1,7 @@
 {
   "cdi": {
     "valor": 13.65,
-    "data": "22/12/2026",
+    "data": "23/12/2026",
     "fonte": "BCB/SGS 4389"
   },
   "ipca_12m": {
@@ -9,7 +9,7 @@
     "data": "01/11/2026",
     "fonte": "BCB/SGS 13522"
   },
-  "atualizado_em": "2026-12-23T16:09-03:00",
+  "atualizado_em": "2026-12-24T15:58-03:00",
   "ipca_focus_12m": {
     "valor": 5.5211,
     "data": "2026-12-18",
